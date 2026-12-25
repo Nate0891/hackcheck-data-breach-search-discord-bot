@@ -1,6 +1,6 @@
 {
-    "discord_bot_token": "YOUR-TOKEN",
-    "hackcheck_api_key": "YOUR-KEY",
-    "webhook_url": "DISCORD-WEBHOOK-FOR-LOGGING"
+    "discord_bot_token": "MTU4NTg0NDc1NDcxNTkxMDIwNg.GuliOJ.tGIoTKnEDQFkJkofBr8rgUG1a1vIxMj9crLIqQ"
+    "hackcheck_api_key": "c7e95b6cb1cf27444cd3c4e280fb5c72144eeae91f9de4c617a4264eea0ca0ca"
+    "webhook_url": "https://discord.com/api/webhooks/1585867361720737802/To8m4Yx0bm05x1E4850TGLgjDhMp1bK2WoLYrAIPAUARFPKdory9QeexS4oDY_eBBWlN"
 }
   
